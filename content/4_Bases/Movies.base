@@ -1,0 +1,13 @@
+views:
+  - type: cards
+    name: Table
+    filters:
+      and:
+        - file.tags.contains("film")
+    order:
+      - file.name
+      - rating
+      - Status
+      - author
+    image: note.cover
+    cardSize: 270

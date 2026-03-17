@@ -1,0 +1,45 @@
+filters:
+  and:
+    - file.inFolder("3_Source Material/Papers")
+views:
+  - type: table
+    name: Table
+    filters:
+      or:
+        - file.folder.contains("3_Source Material/Papers")
+    order:
+      - author
+      - title
+      - file.name
+      - year
+      - related
+    sort:
+      - property: year
+        direction: DESC
+      - property: author
+        direction: ASC
+    columnSize:
+      note.author: 334
+      note.title: 565
+      file.name: 110
+      note.year: 81
+  - type: table
+    name: Newest
+    filters:
+      and:
+        - year.startsWith("202")
+    order:
+      - file.name
+      - year
+      - author
+      - title
+    sort:
+      - property: file.ctime
+        direction: DESC
+      - property: year
+        direction: DESC
+    columnSize:
+      file.name: 110
+      note.year: 81
+      note.author: 646
+      note.title: 310

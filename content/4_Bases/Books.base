@@ -1,0 +1,25 @@
+formulas:
+  pp_progress: if(note["celkem"], if(note["přečteno"], note["přečteno"], 0) + "/" + note["celkem"], " ")
+properties:
+  formula.pp_progress:
+    displayName: Postup
+views:
+  - type: cards
+    name: Table
+    filters:
+      and:
+        - file.hasTag("book")
+    order:
+      - file.name
+      - author
+      - my_rating
+      - rating
+      - pages
+      - genre
+      - formula.pp_progress
+    sort:
+      - property: my_rating
+        direction: DESC
+    image: note.cover
+    cardSize: 230
+    imageAspectRatio: 1.55

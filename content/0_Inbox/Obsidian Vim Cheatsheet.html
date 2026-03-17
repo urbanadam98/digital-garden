@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<title>Obsidian Vim Cheatsheet.html</title>
+<meta http-equiv="Content-Type" content="application/xhtml+xml;charset=utf-8"/>
+<link rel="stylesheet" type="text/css" media="all" href="https://cdn.jsdelivr.net/npm/github-markdown-css/github-markdown.min.css"  />
+<link rel="stylesheet" type="text/css" media="all" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release/build/styles/github.min.css"  /><meta name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no'><style> body { box-sizing: border-box; max-width: 740px; width: 100%; margin: 40px auto; padding: 0 10px; } </style><script id='MathJax-script' async src='https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js'></script><script src='https://cdn.jsdelivr.net/gh/highlightjs/cdn-release/build/highlight.min.js'></script><script>document.addEventListener('DOMContentLoaded', () => { document.body.classList.add('markdown-body'); document.querySelectorAll('pre[lang] > code').forEach((code) => { code.classList.add(code.parentElement.lang); }); document.querySelectorAll('pre > code').forEach((code) => { hljs.highlightBlock(code); }); });</script>
+</head>
+
+<body>
+
+<h1 id="obsidian-vim-doom-emacs-cheatsheet">Obsidian Vim — Doom Emacs
+Cheatsheet</h1>
+<p>Test exportu z <em>Doom emacs</em> do <strong>Markdownu</strong>.</p>
+<blockquote>
+<p>Konfigurace v <code>.obsidian.vimrc</code>. Leader key =
+<code>Space</code>. Notace: <code>SPC</code> = mezerník,
+<code>C-x</code> = Ctrl+x.</p>
+</blockquote>
+<hr />
+<h2 id="insert-mode">Insert mode</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>jk</code></td>
+<td>Opustit insert mode (= <code>Esc</code>)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="navigace">Navigace</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>C-o</code></td>
+<td>Zpět (navigate back)</td>
+</tr>
+<tr>
+<td><code>gs</code> / <code>gd</code></td>
+<td>Otevřít odkaz pod kurzorem (follow link)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="folding-skládání-sekcí">Folding (skládání sekcí)</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Tab</code></td>
+<td>Toggle fold (rekurzivně)</td>
+</tr>
+<tr>
+<td><code>SPC zm</code></td>
+<td>Sbalit vše</td>
+</tr>
+<tr>
+<td><code>SPC zr</code></td>
+<td>Rozbalit vše</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="pohyb-řádků">Pohyb řádků</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Alt+j</code></td>
+<td>Přesunout řádek dolů</td>
+</tr>
+<tr>
+<td><code>Alt+k</code></td>
+<td>Přesunout řádek nahoru</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-f-files">SPC f — Files</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC ff</code> / <code>SPC .</code></td>
+<td>Quick Switcher (hledej soubor)</td>
+</tr>
+<tr>
+<td><code>SPC fn</code></td>
+<td>Nový soubor</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-b-buffers-tabs">SPC b — Buffers / Tabs</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC bb</code></td>
+<td>Přepnout buffer (Quick Switcher)</td>
+</tr>
+<tr>
+<td><code>SPC bd</code> / <code>SPC bk</code></td>
+<td>Zavřít aktuální tab</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-p-projects">SPC p — Projects</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC pp</code></td>
+<td>Přepnout vault</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-s-spc-search">SPC s / SPC / — Search</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC /</code> / <code>SPC ss</code></td>
+<td>Globální hledání ve vaultu</td>
+</tr>
+<tr>
+<td><code>SPC sb</code></td>
+<td>Hledání v aktuálním souboru</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-o-open-panels">SPC o — Open panels</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC oe</code></td>
+<td>File Explorer</td>
+</tr>
+<tr>
+<td><code>SPC ob</code></td>
+<td>Backlinks</td>
+</tr>
+<tr>
+<td><code>SPC oo</code></td>
+<td>Outline (osnova)</td>
+</tr>
+<tr>
+<td><code>SPC og</code></td>
+<td>Graph view</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-w-window-splits">SPC w — Window / Splits</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC wv</code></td>
+<td>Rozdělit vertikálně</td>
+</tr>
+<tr>
+<td><code>SPC ws</code></td>
+<td>Rozdělit horizontálně</td>
+</tr>
+<tr>
+<td><code>SPC wd</code> / <code>SPC wc</code></td>
+<td>Zavřít panel</td>
+</tr>
+<tr>
+<td><code>SPC wn</code></td>
+<td>Další tab</td>
+</tr>
+<tr>
+<td><code>SPC wp</code></td>
+<td>Předchozí tab</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-t-toggle">SPC t — Toggle</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC tv</code></td>
+<td>Přepnout preview / editing mode</td>
+</tr>
+<tr>
+<td><code>SPC ts</code></td>
+<td>Přepnout kontrolu pravopisu</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-h-headings">SPC H — Headings</h2>
+<blockquote>
+<p>Vyžaduje plugin <strong>Heading Shifter</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC H+</code></td>
+<td>Zvýšit úroveň nadpisu (H1 → H2)</td>
+</tr>
+<tr>
+<td><code>SPC H-</code></td>
+<td>Snížit úroveň nadpisu (H2 → H1)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="spc-command-palette">SPC : — Command palette</h2>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Akce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SPC :</code></td>
+<td>Otevřít Command Palette (jako <code>M-x</code> v Doom)</td>
+</tr>
+</tbody>
+</table>
+
+</body>
+</html>

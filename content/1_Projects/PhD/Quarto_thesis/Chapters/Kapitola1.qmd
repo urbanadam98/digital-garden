@@ -1,0 +1,39 @@
+---
+format:
+  pdf:
+    documentclass: ../MastersDoctoralThesis
+    classoption: ["12pt", "czech", "onehalfspacing", "headsepline"]
+    link-citations: true
+  docx: default
+editor:
+  markdown:
+    wrap: none      # žádné tvrdé zalamování
+    canonical: false
+bibliography: references.bib
+---
+
+# Úvod {#sec-Chapter1}
+
+Test toho, jak fungují citace [@bukstein2021].
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque ullamcorper, felis a condimentum lobortis, dolor quam commodo elit, at consectetur justo ipsum eu mi. Etiam vestibulum mi ut mattis iaculis. Suspendisse in leo vitae libero fermentum imperdiet. Ut ultrices, neque vel rutrum dignissim, nibh nunc vestibulum mi, nec vestibulum dui sapien sit amet lectus. Mauris ut ultrices elit, vitae pretium mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur tristique fringilla purus, a porttitor metus rutrum rutrum. Nullam in ipsum in urna blandit cursus at quis dolor. Pellentesque hendrerit, nisi sit amet imperdiet volutpat, velit augue finibus nisi, nec placerat mi lorem id velit. In accumsan urna quis mauris vestibulum, vel tincidunt risus interdum. Vestibulum elementum aliquam sem vitae pulvinar.
+
+Quisque vitae elit eleifend libero viverra ullamcorper. Etiam sed sapien fermentum, placerat lectus non, fringilla tellus. Suspendisse ut massa dui. Proin sodales ultrices neque nec facilisis. Nunc laoreet elit tellus, ut tempor eros pharetra porttitor. Etiam elementum, urna et efficitur fringilla, sem metus fringilla dui, id tempus velit dolor eget erat. Quisque nec feugiat enim. Ut ac eros tincidunt, elementum neque vitae, faucibus metus. Nunc hendrerit tortor tincidunt nisl tincidunt ornare. Donec sed lorem luctus, feugiat leo et, rhoncus urna. Phasellus ac porta lectus. Praesent aliquet, nisi ac condimentum tristique, risus diam consectetur mi, sit amet hendrerit est felis eget mi. Sed vel tortor ex. Suspendisse non luctus nisi. Fusce ullamcorper, quam et ultricies tristique, dolor quam mattis orci, et fermentum ante mi vitae arcu. Quisque cursus pharetra felis.
+
+Fusce non molestie dolor, nec congue nisi. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec pellentesque lacinia bibendum. Quisque elementum metus metus, quis vulputate felis euismod vitae. Etiam sollicitudin luctus tempus. Pellentesque ac mauris id augue efficitur vehicula. Quisque sed nisl id quam consectetur cursus. Proin auctor dui a commodo auctor.
+
+Aliquam luctus erat non hendrerit porttitor. Maecenas id dui id erat faucibus mollis sed non elit. Morbi placerat semper velit feugiat finibus. Vivamus bibendum quam nulla, ac egestas enim rhoncus ut. Praesent condimentum ligula at felis lacinia, posuere elementum ante condimentum. Aenean finibus, dolor a malesuada interdum, est dolor porttitor est, ut volutpat enim metus eu justo. Ut porttitor nibh sit amet lorem interdum volutpat. Aliquam diam turpis, porttitor quis elit et, pharetra rhoncus libero. Morbi a vulputate orci, nec facilisis ante.
+
+Cras vehicula nibh dapibus justo mollis, quis mattis elit cursus. Duis congue ex vitae ipsum pharetra fermentum. Nullam ornare mattis augue ac iaculis. Integer nec nunc a lectus aliquet venenatis. Donec id congue turpis. Vivamus sed sapien euismod mauris suscipit pretium sit amet quis odio. Aliquam sit amet tortor eu sapien molestie suscipit eu vitae ligula.
+
+Duis hendrerit sodales fermentum. Curabitur auctor volutpat pulvinar. Donec laoreet facilisis volutpat. Quisque sem elit, finibus ac finibus at, lacinia sit amet tellus. In hac habitasse platea dictumst. Praesent ultricies accumsan lorem. Vestibulum urna ante, auctor et molestie in, cursus ac.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque ullamcorper, felis a condimentum lobortis, dolor quam commodo elit, at consectetur justo ipsum eu mi. Etiam vestibulum mi ut mattis iaculis. Suspendisse in leo vitae libero fermentum imperdiet. Ut ultrices, neque vel rutrum dignissim, nibh nunc vestibulum mi, nec vestibulum dui sapien sit amet lectus. Mauris ut ultrices elit, vitae pretium mauris. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur tristique fringilla purus, a porttitor metus rutrum rutrum. Nullam in ipsum in urna blandit cursus at quis dolor. Pellentesque hendrerit, nisi sit amet imperdiet volutpat, velit augue finibus nisi, nec placerat mi lorem id velit. In accumsan urna quis mauris vestibulum, vel tincidunt risus interdum. Vestibulum elementum aliquam sem vitae pulvinar.
+
+## Test
+
+Quisque vitae elit eleifend libero viverra ullamcorper. Etiam sed sapien fermentum, placerat lectus non, fringilla tellus. Suspendisse ut massa dui. Proin sodales ultrices neque nec facilisis. Nunc laoreet elit tellus, ut tempor eros pharetra porttitor. Etiam elementum, urna et efficitur fringilla, sem metus fringilla dui, id tempus velit dolor eget erat. Quisque nec feugiat enim. Ut ac eros tincidunt, elementum neque vitae, faucibus metus. Nunc hendrerit tortor tincidunt nisl tincidunt ornare. Donec sed lorem luctus, feugiat leo et, rhoncus urna. Phasellus ac porta lectus. Praesent aliquet, nisi ac condimentum tristique, risus diam consectetur mi, sit amet hendrerit est felis eget mi. Sed vel tortor ex. Suspendisse non luctus nisi. Fusce ullamcorper, quam et ultricies tristique, dolor quam mattis orci, et fermentum ante mi vitae arcu. Quisque cursus pharetra felis.
+
+Fusce non molestie dolor, nec congue nisi. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec pellentesque lacinia bibendum. Quisque elementum metus metus, quis vulputate felis euismod vitae. Etiam sollicitudin luctus tempus. Pellentesque ac mauris id augue efficitur vehicula. Quisque sed nisl id quam consectetur cursus. Proin auctor dui a commodo auctor.
+
+Aliquam luctus erat non hendrerit porttitor. Maecenas id dui id erat faucibus mollis sed non elit. Morbi placerat semper velit feugiat finibus. Vivamus bibendum quam nulla, ac egestas enim rhoncus ut. Praesent condimentum ligula at felis lacinia, posuere elementum ante condimentum. Aenean finibus, dolor a malesuada interdum, est dolor porttitor est, ut volutpat enim metus eu justo. Ut porttitor nibh sit amet lorem interdum volutpat. Aliquam diam turpis, porttitor quis elit et, pharetra rhoncus libero. Morbi a vulputate orci, nec facilisis ante.

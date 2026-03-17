@@ -1,0 +1,37 @@
+{
+	"nodes":[
+		{"id":"0f7b0c4c906a2e38","x":-672,"y":-280,"width":1052,"height":380,"color":"3","type":"group","label":"Pole evropské kopané"},
+		{"type":"file","file":"4_Full Notes/UEFA.md","id":"8ffcf337211177c4","x":-388,"y":-160,"width":108,"height":73,"color":"1"},
+		{"type":"file","file":"4_Full Notes/FIFA.md","id":"54cfb0847621ecff","x":-534,"y":-260,"width":400,"height":50,"color":"5"},
+		{"type":"file","file":"4_Full Notes/FAČR.md","id":"8580a23a5b7f5372","x":-534,"y":320,"width":400,"height":50,"color":"1"},
+		{"type":"file","file":"4_Full Notes/LFA.md","id":"132f09c1be6babce","x":-40,"y":320,"width":400,"height":50,"color":"#1684bb"},
+		{"type":"file","file":"4_Full Notes/ECA (European_Club_Association).md","id":"a0ca1a42c9750746","x":-626,"y":23,"width":238,"height":57,"color":"4"},
+		{"type":"file","file":"4_Full Notes/NSA (Národní_Sportovní_Agentura).md","id":"d00d2bf40b27e77b","x":-840,"y":240,"width":240,"height":50},
+		{"type":"file","file":"000_Zettelkasten/MŠMT.md","id":"07cf3875b06d9a36","x":-1020,"y":215,"width":107,"height":50},
+		{"type":"file","file":"4_Full Notes/ČAFH (Česká_Asociace_Fotbalových_Hráčů).md","id":"ac9a2245e9ce085a","x":-361,"y":497,"width":400,"height":50},
+		{"type":"file","file":"4_Full Notes/HFU (Hráčská_Fotbalová_Unie).md","id":"fab071ff290a84d2","x":-724,"y":497,"width":248,"height":50},
+		{"type":"text","text":"profesionální ligy (1., 2. a juniorská)","id":"4a4794b666f74052","x":157,"y":474,"width":250,"height":60},
+		{"type":"text","text":"reprezentace + domácí pohár","id":"f2010a5fdf4b8a46","x":-532,"y":623,"width":250,"height":60},
+		{"type":"file","file":"4_Full Notes/EU.md","id":"66ec309048b41eeb","x":-652,"y":-148,"width":105,"height":50},
+		{"type":"file","file":"4_Full Notes/FIFPro.md","id":"ae136d198f6c854a","x":-40,"y":-156,"width":400,"height":58},
+		{"type":"file","file":"4_Full Notes/EFA (European_Football_Association).md","id":"78f023b08c9939a9","x":-282,"y":27,"width":273,"height":50,"color":"4"}
+	],
+	"edges":[
+		{"id":"18895c24b904f1b8","fromNode":"8ffcf337211177c4","fromSide":"left","toNode":"66ec309048b41eeb","toSide":"right"},
+		{"id":"8d5771600c5a9198","fromNode":"8ffcf337211177c4","fromSide":"bottom","toNode":"8580a23a5b7f5372","toSide":"top"},
+		{"id":"89590e44cbe5cbd9","fromNode":"8580a23a5b7f5372","fromSide":"right","toNode":"132f09c1be6babce","toSide":"left"},
+		{"id":"aa2f9b65da0681e8","fromNode":"8ffcf337211177c4","fromSide":"top","toNode":"54cfb0847621ecff","toSide":"bottom"},
+		{"id":"ab1b6ee6e2e1547e","fromNode":"8ffcf337211177c4","fromSide":"right","toNode":"ae136d198f6c854a","toSide":"left"},
+		{"id":"0eb4c5e280094d59","fromNode":"54cfb0847621ecff","fromSide":"right","toNode":"ae136d198f6c854a","toSide":"left"},
+		{"id":"c5f0182f388c70fc","fromNode":"8ffcf337211177c4","fromSide":"bottom","toNode":"78f023b08c9939a9","toSide":"top"},
+		{"id":"d6e10c49c8ec40f7","fromNode":"8ffcf337211177c4","fromSide":"bottom","toNode":"a0ca1a42c9750746","toSide":"top"},
+		{"id":"7a5d7165ddb72ff7","fromNode":"8580a23a5b7f5372","fromSide":"left","toNode":"d00d2bf40b27e77b","toSide":"right"},
+		{"id":"1feb971768d3fbdd","fromNode":"d00d2bf40b27e77b","fromSide":"left","toNode":"07cf3875b06d9a36","toSide":"right"},
+		{"id":"7f0bd962651c1d92","fromNode":"ac9a2245e9ce085a","fromSide":"right","toNode":"ae136d198f6c854a","toSide":"right"},
+		{"id":"abf4fb4ca896e7bd","fromNode":"8580a23a5b7f5372","fromSide":"bottom","toNode":"fab071ff290a84d2","toSide":"top"},
+		{"id":"005e99e8bdba4c55","fromNode":"132f09c1be6babce","fromSide":"bottom","toNode":"4a4794b666f74052","toSide":"top"},
+		{"id":"06cfaa6392c75e7f","fromNode":"8580a23a5b7f5372","fromSide":"bottom","toNode":"f2010a5fdf4b8a46","toSide":"top"},
+		{"id":"faa40b5859be77d4","fromNode":"78f023b08c9939a9","fromSide":"right","toNode":"132f09c1be6babce","toSide":"top"},
+		{"id":"06a71cdaeefa7586","fromNode":"54cfb0847621ecff","fromSide":"left","toNode":"66ec309048b41eeb","toSide":"top"}
+	]
+}

@@ -1,0 +1,51 @@
+---
+format:
+  pdf:
+    documentclass: ../MastersDoctoralThesis
+    classoption: ["12pt", "czech", "onehalfspacing", "headsepline"]
+    link-citations: true
+  docx: default
+editor:
+  markdown:
+    wrap: none      # žádné tvrdé zalamování
+    canonical: false
+bibliography: references.bib
+---
+
+# Metodologie
+
+## Použité metody
+
+### Kvalitativní SNA
+
+#### Hranice SNA
+
+-   Vytyčení hranic [@laumann1983]
+
+Obecný úvod do SNA
+
+-   Koncentrický mapovací kruh [@vanwaes2020]
+-   Analýza dokumentů [@greenwood1996]
+
+@antonucci1986
+
+### Polostrukturované rozhovory
+
+
+Test toho, jak se mi bude psát v Positronu.
+
+Test toho, jak se mi píše v Obsidianu.
+
+### Analýza dokumentů
+
+## Kontaktování komunikačních partnerů
+
+Snowball [@gratton2001]
+
+Využití Linkedin (sociálních sítí)
+
+A co toto [@greenwood2002]?
+
+## Sběr dat
+
+## Analýza

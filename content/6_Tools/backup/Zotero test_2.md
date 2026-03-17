@@ -1,0 +1,77 @@
+---
+cssclass: research-note
+type: "{{itemType}}"{% for type, creators in creators | groupby("creatorType") -%}{% if loop.first %}
+{% endif %}{{type | replace("interviewee", "author") | replace("director", "author") | replace("presenter", "author") | replace("podcaster", "author") | replace("programmer", "author") | replace("cartographer", "author") | replace("inventor", "author") | replace("sponsor", "author")  | replace("performer", "author") | replace("artist", "author")}}: "{%- for creator in creators -%}{%- if creator.name %}{{creator.name}}{%- else %}{{creator.lastName}}, {{creator.firstName}}{%- endif %}{% if not loop.last %}; {% endif %}{% endfor %}"{% if not loop.last %}
+{% endif %}{%- endfor %}{% if title %}
+title: "{{title}}"{% endif %}{% if publicationTitle %}
+publication: "{{publicationTitle}}"{% endif %}{% if date %}
+date: {{date | format("YYYY-MM-DD")}}{% endif %}{% if archive %}
+archive: "{{archive}}"{% endif %}{% if archiveLocation %}
+archive-location: "{{archiveLocation}}"{% endif %}
+citekey: {{citekey}}
+tag: "{{allTags}}"
+---
+---
+
+{{bibliography}}
+[[{{uri}}|online]] [[{{desktopURI}}|local]] {%- for attachment in attachments | filterby("path", "endswith", ".pdf") %} [[" ", " "|pdf](file://{{attachment.path | replace(" ", " "|pdf]]}})
+{%- if abstractNote %} 
+**Abstract:** 
+{{abstractNote}} {%- endif -%}
+{% if loop.last %} 
+{% endif %}{%- endfor %}
+ 
+---
+
+### Index
+start-date:: {% if date %}{{date | format("YYYY-MM-DD")}}{% endif %}
+end-date::
+page-no:: {% for annotation in annotations %}{% if loop.first %}{{annotation.pageLabel}}{% endif %}{% endfor %}
+### Connections
+comment:: 
+
+---
+
+### Note
+
+{% macro calloutHeader(color) -%}
+
+{%- if color == "#ffd400" -%}
+Important Information
+{%- endif -%}
+
+{%- if color == "#ff6666" -%}
+Opposing Argument or Weakness
+{%- endif -%}
+
+{%- if color == "#5fb236" -%}
+Methodology, Research Question, Conclusion
+{%- endif -%}
+
+{%- if color == "#2ea8e5" -%}
+Important to my Argument
+{%- endif -%}
+
+{%- if color == "#a28ae5" -%}
+Further examination/ need to define
+{%- endif -%}
+
+{%- endmacro -%}
+
+
+{% persist "annotations" %}
+{% set annotations = annotations | filterby("date", "dateafter", lastImportDate) -%}
+{% if annotations.length > 0 %}
+### Imported on {{importDate | format("YYYY-MM-DD h:mm a")}}
+
+{%- for annotation in annotations %}
+{% if annotation.color !== "#964b00" %}
+>[!quote{% if annotation.color %}|{{annotation.color}}{% endif %}] {{calloutHeader(annotation.color)}}
+>{%- endif -%}{% if annotation.imageRelativePath %}
+![[{{annotation.imageRelativePath}}]] {% endif %}{% if annotation.annotatedText %}
+{{annotation.annotatedText}} [[p. {{annotation.pageLabel}}|[p. {{annotation.pageLabel}})](zotero://open-pdf/library/items/{{annotation.attachment.itemKey}}?page={{annotation.pageLabel}}&annotation={{annotation.id}}|(p. {{annotation.pageLabel}}|[p. {{annotation.pageLabel}})]]]]{%- endif %}{%- if annotation.comment%}
+%%{{annotation.comment}}%%{%- endif %}{%- endfor %}{% endif %} {% endpersist %}
+
+---
+[[Bibliography]]
+## Related ideas:

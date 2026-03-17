@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"5d12c1cf8bb24517","x":-780,"y":-413,"width":1240,"height":753,"color":"2","type":"group","label":"Evropská kopaná"},
+		{"id":"4c22e63f1a95e617","x":-640,"y":-240,"width":1000,"height":440,"color":"1","type":"group","label":"Česká kopaná"},
+		{"id":"909c78265e2d7ff8","x":-580,"y":-413,"width":505,"height":573,"color":"4","type":"group","label":"Hráčské unie"},
+		{"id":"f3dac5b8937bb48b","x":-70,"y":-413,"width":400,"height":573,"color":"5","type":"group","label":"Klubové asociace"},
+		{"id":"436a8711c7a9d1ee","x":55,"y":-320,"width":250,"height":60,"type":"text","text":"ECA"},
+		{"id":"617f5a120e63173e","x":-482,"y":-365,"width":125,"height":50,"type":"text","text":"FIFPro"},
+		{"id":"e47264b0b34a802f","x":-195,"y":-400,"width":250,"height":80,"type":"text","text":"**UEFA** - IGU"},
+		{"id":"48a591eeea412ad7","x":65,"y":-400,"width":225,"height":70,"type":"text","text":"European Leagues"},
+		{"id":"be0a60d387e22992","x":0,"y":-50,"width":250,"height":60,"type":"text","text":"LFA\n"},
+		{"id":"cdffdc03ae009d6a","x":-265,"y":-200,"width":250,"height":60,"type":"text","text":"**FAČR**"},
+		{"id":"c250fa80ef0ee1d3","x":0,"y":70,"width":250,"height":60,"type":"text","text":"Kluby"},
+		{"id":"0f16bb150312da56","x":-544,"y":-140,"width":250,"height":60,"type":"text","text":"ČAFH"},
+		{"id":"e3f8ba6c6eeac055","x":-544,"y":10,"width":250,"height":60,"type":"text","text":"HFU"}
+	],
+	"edges":[
+		{"id":"00eda5f809b46bfe","fromNode":"c250fa80ef0ee1d3","fromSide":"top","toNode":"be0a60d387e22992","toSide":"bottom","color":"5"},
+		{"id":"1909b890a1fdd235","fromNode":"be0a60d387e22992","fromSide":"top","toNode":"48a591eeea412ad7","toSide":"right","color":"5"},
+		{"id":"5a2091114e99b940","fromNode":"0f16bb150312da56","fromSide":"left","toNode":"617f5a120e63173e","toSide":"left","color":"1"},
+		{"id":"bc72263d8d4390a8","fromNode":"e3f8ba6c6eeac055","fromSide":"right","toNode":"cdffdc03ae009d6a","toSide":"bottom","color":"1"},
+		{"id":"d7b65d93ae6c68cb","fromNode":"be0a60d387e22992","fromSide":"left","toNode":"cdffdc03ae009d6a","toSide":"right","color":"5","label":"střet"},
+		{"id":"7372247274710186","fromNode":"0f16bb150312da56","fromSide":"bottom","toNode":"e3f8ba6c6eeac055","toSide":"top","color":"1","label":"střet"},
+		{"id":"512cf3ca28ba8781","fromNode":"c250fa80ef0ee1d3","fromSide":"right","toNode":"436a8711c7a9d1ee","toSide":"right","color":"5"}
+	]
+}

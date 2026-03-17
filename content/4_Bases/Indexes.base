@@ -1,0 +1,44 @@
+formulas:
+  e: ""
+views:
+  - type: table
+    name: Umělá inteligence
+    filters:
+      or:
+        - index.contains(link("Umělá inteligence"))
+        - kategorie.contains(link("AI a člověk"))
+        - kategorie.contains(link("Technologický dopad"))
+        - kategorie.contains(link("AI a věda"))
+    order:
+      - file.name
+      - kategorie
+      - index
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: formula.e
+        direction: DESC
+      - property: index
+        direction: ASC
+      - property: kategorie
+        direction: ASC
+    columnSize:
+      file.name: 422
+      note.kategorie: 154
+  - type: table
+    name: NTK
+    filters:
+      or:
+        - index == "NTK"
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Indexes
+    filters:
+      and:
+        - file.folder == "5_Bases/Indexes"
+    order:
+      - file.name

@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"c09fc8b069b2866f","type":"text","text":"\n\n\n**Academic article**\n","x":-125,"y":-10,"width":265,"height":130,"color":"#00fffb"},
+		{"id":"85f50cec50f0cac5","type":"text","text":"BLUE\n - \"ℹ Background information, Prerequisites\"","x":-590,"y":-60,"width":250,"height":106,"color":"#1980e1"},
+		{"id":"e3253389773f4f5b","type":"text","text":"yellow\n- \"⭐ Interesting point, Facts, Examples\"","x":278,"y":31,"width":250,"height":109,"color":"3"},
+		{"id":"0fcb6eb01febceab","type":"text","text":"GREEN\n- \"❓ Assumptions, Questions, Goals, Problems\"","x":-120,"y":240,"width":250,"height":100,"color":"4"},
+		{"id":"67265767bd5ab1bb","type":"text","text":"PURPLE\n-  \"📊 Main findings, Results, Conclusions\"","x":153,"y":175,"width":250,"height":115,"color":"6"},
+		{"id":"d6f0cbf4644d49cf","x":-381,"y":175,"width":250,"height":95,"color":"2","type":"text","text":"ORANGE\n- \"⚠️ Disagree with author\""},
+		{"id":"82d327c9f12a2776","x":-382,"y":-233,"width":250,"height":123,"type":"text","text":"GREY\n- \"📅 Vocabulary, Names, Dates, Definitions\""},
+		{"id":"131b63a873262087","x":153,"y":-173,"width":250,"height":87,"color":"#ff2ef8","type":"text","text":"MAGENTA\n- \"📄 Important references\""},
+		{"id":"3985eb1e3e8282d2","type":"text","text":"RED\n- \"🧪Experimental details or Methods\"","x":-110,"y":-286,"width":250,"height":107,"color":"1"}
+	],
+	"edges":[
+		{"id":"f91c027714c9e527","fromNode":"c09fc8b069b2866f","fromSide":"left","toNode":"85f50cec50f0cac5","toSide":"right"},
+		{"id":"a3b4e2144b4921df","fromNode":"c09fc8b069b2866f","fromSide":"top","toNode":"3985eb1e3e8282d2","toSide":"bottom"},
+		{"id":"165dc9b86fa56ca9","fromNode":"c09fc8b069b2866f","fromSide":"right","toNode":"e3253389773f4f5b","toSide":"left"},
+		{"id":"980beb3723262b3c","fromNode":"c09fc8b069b2866f","fromSide":"bottom","toNode":"0fcb6eb01febceab","toSide":"top"},
+		{"id":"6ebd8c43d88c83d3","fromNode":"c09fc8b069b2866f","fromSide":"bottom","toNode":"67265767bd5ab1bb","toSide":"top"},
+		{"id":"b0f6764b420ede45","fromNode":"c09fc8b069b2866f","fromSide":"bottom","toNode":"d6f0cbf4644d49cf","toSide":"top"},
+		{"id":"5e2bed8a2f4fa358","fromNode":"c09fc8b069b2866f","fromSide":"top","toNode":"131b63a873262087","toSide":"bottom"},
+		{"id":"41c942980ddd08fe","fromNode":"c09fc8b069b2866f","fromSide":"top","toNode":"82d327c9f12a2776","toSide":"bottom"}
+	]
+}

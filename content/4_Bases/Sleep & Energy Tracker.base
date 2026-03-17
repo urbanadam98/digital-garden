@@ -1,0 +1,84 @@
+filters:
+  and:
+    - file.inFolder("7_Personal/Timestamps")
+    - file.hasTag("DailyNote")
+formulas:
+  den: date(file.basename).format("dddd")
+  spanek_viz: if(spánek == 1, "■□□□□□□□□□", if(spánek == 2, "■■□□□□□□□□", if(spánek == 3, "■■■□□□□□□□", if(spánek == 4, "■■■■□□□□□□", if(spánek == 5, "■■■■■□□□□□", if(spánek == 6, "■■■■■■□□□□", if(spánek == 7, "■■■■■■■□□□", if(spánek == 8, "■■■■■■■■□□", if(spánek == 9, "■■■■■■■■■□", if(spánek == 10, "■■■■■■■■■■", "–"))))))))))
+  energie_viz: if(energie == 1, "■□□□□□□□□□", if(energie == 2, "■■□□□□□□□□", if(energie == 3, "■■■□□□□□□□", if(energie == 4, "■■■■□□□□□□", if(energie == 5, "■■■■■□□□□□", if(energie == 6, "■■■■■■□□□□", if(energie == 7, "■■■■■■■□□□", if(energie == 8, "■■■■■■■■□□", if(energie == 9, "■■■■■■■■■□", if(energie == 10, "■■■■■■■■■■", "–"))))))))))
+  spanek_trend: if(spánek, if(number(spánek) >= 7, "😴 ✅", if(number(spánek) >= 5, "😴 ⚠️", "😴 ❌")), "–")
+  energie_trend: if(energie, if(number(energie) >= 7, "⚡ ✅", if(number(energie) >= 5, "⚡ ⚠️", "⚡ ❌")), "–")
+properties:
+  spánek:
+    displayName: h
+  energie:
+    displayName: /10
+  váha:
+    displayName: Váha (kg)
+  formula.den:
+    displayName: Den
+  formula.spanek_viz:
+    displayName: 😴 Spánek
+  formula.energie_viz:
+    displayName: ⚡ Energie
+  formula.spanek_trend:
+    displayName: Spánek
+  formula.energie_trend:
+    displayName: Energie
+views:
+  - type: table
+    name: Tento týden
+    filters:
+      and:
+        - date(file.basename) >= today() - "6d"
+    order:
+      - file.name
+      - formula.den
+      - formula.spanek_viz
+      - spánek
+      - formula.energie_viz
+      - energie
+      - váha
+    summaries:
+      spánek: Average
+      energie: Average
+  - type: table
+    name: Posledních 30 dní
+    filters:
+      and:
+        - date(file.basename) >= today() - "29d"
+    order:
+      - file.name
+      - formula.den
+      - formula.spanek_viz
+      - spánek
+      - formula.energie_viz
+      - energie
+      - váha
+    limit: 30
+    summaries:
+      spánek: Average
+      energie: Average
+    columnSize:
+      formula.energie_viz: 192
+  - type: table
+    name: Přehled vše
+    order:
+      - file.name
+      - formula.den
+      - spánek
+      - energie
+      - formula.energie_trend
+      - váha
+      - formula.spanek_trend
+    sort:
+      - property: formula.energie_trend
+        direction: DESC
+      - property: formula.spanek_trend
+        direction: ASC
+    summaries:
+      spánek: Average
+      energie: Average
+      váha: Average
+    columnSize:
+      formula.energie_trend: 123

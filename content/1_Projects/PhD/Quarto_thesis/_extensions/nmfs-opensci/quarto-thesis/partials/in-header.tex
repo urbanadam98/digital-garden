@@ -1,0 +1,45 @@
+\usepackage[utf8]{inputenc} % Required for inputting international characters
+%\usepackage[T1]{fontenc} % Output font encoding for international characters; causes problems for xelatex
+
+% JAZYK (XeLaTeX/LuaLaTeX)
+\usepackage{polyglossia}
+\setmainlanguage{czech} % hlavní jazyk
+% volitelně fonty, pokud nemáš:
+% \setmainfont{TeX Gyre Termes}
+
+% název kapitoly malým písmenem
+\gappto\captionsczech{\renewcommand{\chaptername}{Kapitola}}
+
+% HLAVIČKA – pokud chceš v headeru "kapitola 1. "
+\makeatletter
+\renewcommand*{\chaptermarkformat}{\chaptername~\thechapter\enspace}
+\makeatother
+
+%\usepackage{mathpazo} % Use the Palatino font by default
+
+%\usepackage[style=apa, backend=biber, sortcites=true, natbib=true, language=czech, babel=other]{biblatex}
+
+%\DeclareLanguageMapping{czech}{czech-apa}
+
+\usepackage[autostyle=true]{csquotes} % Required to generate language-dependent quotes in the bibliography
+
+
+
+
+%----------------------------------------------------------------------------------------
+%	MARGINS
+%----------------------------------------------------------------------------------------
+
+\geometry{
+	headheight=4ex,
+	includehead,
+	includefoot
+}
+
+\raggedbottom
+
+\AtBeginDocument{
+\hypersetup{pdftitle=\ttitle} % Set the PDF's title to your title
+\hypersetup{pdfauthor=\authorname} % Set the PDF's author to your name
+\hypersetup{pdfkeywords=\keywordnames} % Set the PDF's keywords to your keywords
+}

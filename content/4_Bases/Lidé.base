@@ -1,0 +1,22 @@
+views:
+  - type: cards
+    name: Table
+    filters:
+      and:
+        - tags.contains("people")
+    order:
+      - file.name
+      - Obor
+    image: cover
+    cardSize: 190
+    imageAspectRatio: 0.85
+  - type: list
+    name: Table
+    filters:
+      and:
+        - tags.contains("people")
+    order:
+      - file.name
+      - Obor
+    image: cover
+    cardSize: 140

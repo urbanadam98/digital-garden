@@ -1,0 +1,43 @@
+views:
+  - type: table
+    name: Tags
+    filters:
+      and:
+        - file.folder == "5_Bases/Tags"
+    order:
+      - file.name
+    sort:
+      - property: file.links
+        direction: DESC
+    image: cover
+  - type: table
+    name: AI a člověk
+    filters:
+      or:
+        - file.hasLink("5_Bases/Tags/AI a člověk")
+    order:
+      - file.name
+      - created
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+      - property: created
+        direction: DESC
+    columnSize:
+      file.name: 268
+      note.created: 179
+  - type: table
+    name: AI a věda
+    filters:
+      and:
+        - file.hasLink("5_Bases/Tags/AI a věda")
+    order:
+      - file.name
+      - created
+    sort:
+      - property: created
+        direction: DESC
+    columnSize:
+      file.name: 512
+      note.created: 179

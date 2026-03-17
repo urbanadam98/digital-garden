@@ -1,0 +1,9 @@
+% --- přidání češtiny a úprava názvu kapitol ---
+
+\usepackage[czech]{babel}
+\addto\captionsczech{\renewcommand{\chaptername}{kapitola}}
+
+% --- přepsání formátu hlavičky ---
+\makeatletter
+\renewcommand*{\chaptermarkformat}{\chaptername~\thechapter.\enspace}
+\makeatother

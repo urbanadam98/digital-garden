@@ -1,0 +1,15 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.hasTag("quote")
+    order:
+      - file.name
+      - rating
+      - author
+    sort:
+      - property: rating
+        direction: DESC
+    columnSize:
+      note.rating: 139
